@@ -1,0 +1,498 @@
+<!doctype html>
+<!--
+  Nama    : Hasna Naima Ayu Anjani
+  NIM     : 25.12.3482
+  Kelas   : SI01
+  Tanggal : 20 Mei 2026
+-->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulir Penawaran Kerjasama</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="kerja.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-md">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">hasnaima</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="kerjasama.html">Kerja Sama</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="site-header">
+      <h1>Kerja Sama</h1>
+      <p>
+        Tertarik berkolaborasi? Isi formulir di bawah ini dan saya akan segera
+        menghubungi Anda.
+      </p>
+    </header>
+
+    <div class="kerjasama-wrap">
+      <p class="back-link">
+        <a href="index.html">&#8592; Kembali ke Beranda</a>
+      </p>
+
+      <div class="form-card">
+        <div class="form-card-header">
+          <h2>Formulir Penawaran Kerjasama</h2>
+          <p>Mohon isi semua data dengan lengkap dan benar</p>
+        </div>
+
+        <div class="form-body">
+          <form id="formKerjasama" novalidate>
+            <table>
+              <tr>
+                <th colspan="2">Detail Informasi Anda</th>
+              </tr>
+
+              <tr>
+                <td class="label-col">
+                  <label for="nama"
+                    >Nama <span style="color: #e53e3e">*</span></label
+                  >
+                </td>
+                <td>
+                  <input
+                    type="text"
+                    id="nama"
+                    name="nama"
+                    placeholder="Nama lengkap Anda"
+                  />
+                </td>
+              </tr>
+
+              <tr>
+                <td class="label-col">
+                  <label for="nim"
+                    >NIM <span style="color: #e53e3e">*</span></label
+                  >
+                </td>
+                <td>
+                  <input
+                    type="text"
+                    id="nim"
+                    name="nim"
+                    placeholder="NIM"
+                    style="width: 55%"
+                  />
+                  <span class="nim-hint">Contoh: 22.11.1234</span>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="label-col">
+                  <label for="alamat"
+                    >Alamat <span style="color: #e53e3e">*</span></label
+                  >
+                </td>
+                <td>
+                  <textarea
+                    id="alamat"
+                    name="alamat"
+                    rows="3"
+                    placeholder="Jl. Contoh No. 1, Kota..."
+                  ></textarea>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="label-col">
+                  <label for="wa"
+                    >No. WA <span style="color: #e53e3e">*</span></label
+                  >
+                </td>
+                <td>
+                  <input
+                    type="text"
+                    id="wa"
+                    name="wa"
+                    style="width: 60%"
+                    placeholder="08xx-xxxx-xxxx"
+                  />
+                </td>
+              </tr>
+
+              <tr>
+                <td class="label-col">
+                  <label for="email"
+                    >Email <span style="color: #e53e3e">*</span></label
+                  >
+                </td>
+                <td>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    style="width: 70%"
+                    placeholder="nama@email.com"
+                  />
+                </td>
+              </tr>
+
+              <tr>
+                <td class="label-col">
+                  Jenis Kelamin <span style="color: #e53e3e">*</span>
+                </td>
+                <td id="jk-cell">
+                  <input type="radio" name="jk" id="jk_l" value="L" />
+                  <label for="jk_l">Laki-laki</label>
+                  <input
+                    type="radio"
+                    name="jk"
+                    id="jk_p"
+                    value="P"
+                    style="margin-left: 20px"
+                  />
+                  <label for="jk_p">Perempuan</label>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="label-col">
+                  Bidang Kerjasama <span style="color: #e53e3e">*</span>
+                </td>
+                <td id="bidang-cell">
+                  <input
+                    type="checkbox"
+                    id="bid_mm"
+                    name="bidang"
+                    value="multimedia"
+                  />
+                  <label for="bid_mm">Multimedia</label>&nbsp;
+                  <input
+                    type="checkbox"
+                    id="bid_wd"
+                    name="bidang"
+                    value="webdev"
+                  />
+                  <label for="bid_wd">Web Dev</label>&nbsp;
+                  <input
+                    type="checkbox"
+                    id="bid_ft"
+                    name="bidang"
+                    value="fintech"
+                  />
+                  <label for="bid_ft">Fintech</label>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="label-col">
+                  <label for="file_penawaran">File Penawaran</label>
+                </td>
+                <td>
+                  <input
+                    type="file"
+                    id="file_penawaran"
+                    name="file_penawaran"
+                    accept=".pdf,.doc,.docx"
+                  />
+                  <small
+                    style="
+                      display: block;
+                      color: var(--muted);
+                      font-size: 0.78rem;
+                      margin-top: 3px;
+                    "
+                    >Format: PDF / DOC (maks. 5 MB)</small
+                  >
+                </td>
+              </tr>
+
+              <tr>
+                <td class="label-col">
+                  <label for="tanggal"
+                    >Tanggal Pelaksanaan
+                    <span style="color: #e53e3e">*</span></label
+                  >
+                </td>
+                <td>
+                  <input type="datetime-local" id="tanggal" name="tanggal" />
+                </td>
+              </tr>
+
+              <tr>
+                <td class="label-col">
+                  <label for="domisili"
+                    >Domisili <span style="color: #e53e3e">*</span></label
+                  >
+                </td>
+                <td>
+                  <select id="domisili" name="domisili">
+                    <option value="">--Pilih Domisili--</option>
+                    <option value="kota_yk">Kota Yogyakarta</option>
+                    <option value="sleman">Sleman</option>
+                    <option value="bantul">Bantul</option>
+                    <option value="kulonprogo">Kulon Progo</option>
+                    <option value="gunungkidul">Gunungkidul</option>
+                  </select>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="label-col">
+                  <label for="pesan">Pesan / Keterangan</label>
+                </td>
+                <td>
+                  <textarea
+                    id="pesan"
+                    name="pesan"
+                    rows="3"
+                    placeholder="Tuliskan detail atau harapan kerjasama Anda di sini..."
+                  ></textarea>
+                </td>
+              </tr>
+
+              <tr>
+                <td colspan="2" style="border: none; padding: 0.8rem 0.8rem 0">
+                  <div class="toggle-row" id="terms-row">
+                    <label class="switch">
+                      <input type="checkbox" id="toggleTerms" />
+                      <span class="slider"></span>
+                    </label>
+                    <span class="toggle-label">
+                      Saya setuju dengan
+                      <a href="#" onclick="return false;"
+                        >Syarat &amp; Ketentuan</a
+                      >
+                    </span>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td colspan="2" class="center-btn">
+                  <button
+                    type="submit"
+                    class="btn-submit"
+                    id="btnSubmit"
+                    disabled
+                  >
+                    Submit
+                  </button>
+                  <button type="button" class="btn-reset" id="btnReset">
+                    Reset
+                  </button>
+                </td>
+              </tr>
+            </table>
+          </form>
+          <p class="form-note">
+            &#128274; Data Anda terlindungi dan tidak akan dibagikan kepada
+            pihak ketiga.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026</p>
+      <p style="font-size: 0.78rem; margin-top: 0.3rem; color: var(--muted)">
+        Universitas AMIKOM Yogyakarta
+      </p>
+    </footer>
+
+    <div class="modal-overlay" id="modalConfirm">
+      <div class="modal-box modal-confirm">
+        <div class="modal-title-bar">
+          <span
+            ><i class="bi bi-exclamation-triangle-fill"></i>&nbsp; Konfirmasi
+            Pendaftaran</span
+          >
+          <button class="close-x" id="closeConfirm">&times;</button>
+        </div>
+        <div class="modal-icon">❓</div>
+        <h3>Apakah data sudah benar?</h3>
+        <p>
+          Pastikan seluruh data yang Anda masukkan sudah sesuai sebelum mengirim
+          pendaftaran.
+        </p>
+        <div class="modal-actions">
+          <button class="btn-batal" id="btnBatal">
+            <i class="bi bi-x-lg"></i> Batal
+          </button>
+          <button class="btn-kirim" id="btnKirim">
+            <i class="bi bi-send-fill"></i> Ya, Kirim
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="modalSuccess">
+      <div class="modal-box modal-success">
+        <div class="modal-icon-success">&#10003;</div>
+        <h3>Pendaftaran Berhasil!</h3>
+        <p>Tim kami akan menghubungi kamu via email &amp; WhatsApp.</p>
+        <button class="btn-mengerti" id="btnMengerti">OK, Mengerti!</button>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      window.addEventListener("scroll", () => {
+        document
+          .querySelector(".navbar")
+          .classList.toggle("scrolled", window.scrollY > 20);
+      });
+
+      const toggleTerms = document.getElementById("toggleTerms");
+      const btnSubmit = document.getElementById("btnSubmit");
+      const termsRow = document.getElementById("terms-row");
+
+      toggleTerms.addEventListener("change", () => {
+        btnSubmit.disabled = !toggleTerms.checked;
+        termsRow.style.borderColor = toggleTerms.checked
+          ? "var(--sky)"
+          : "var(--sky-light)";
+      });
+
+      const requiredFields = [
+        document.getElementById("nama"),
+        document.getElementById("nim"),
+        document.getElementById("alamat"),
+        document.getElementById("wa"),
+        document.getElementById("email"),
+        document.getElementById("tanggal"),
+        document.getElementById("domisili"),
+      ];
+
+      function markInvalid(el, yes) {
+        if (yes) el.classList.add("invalid");
+        else el.classList.remove("invalid");
+      }
+
+      requiredFields.forEach((el) => {
+        el.addEventListener("blur", () => markInvalid(el, !el.value.trim()));
+        el.addEventListener("input", () => {
+          if (el.value.trim()) markInvalid(el, false);
+        });
+      });
+
+      function validateAll() {
+        let ok = true;
+
+        requiredFields.forEach((el) => {
+          if (!el.value.trim()) {
+            markInvalid(el, true);
+            ok = false;
+          } else markInvalid(el, false);
+        });
+
+        const jkChecked = document.querySelector('input[name="jk"]:checked');
+        const jkCell = document.getElementById("jk-cell");
+        if (!jkChecked) {
+          jkCell.style.outline = "2px solid #e53e3e";
+          jkCell.style.borderRadius = "6px";
+          ok = false;
+        } else {
+          jkCell.style.outline = "";
+        }
+
+        const bidangChecked = document.querySelectorAll(
+          'input[name="bidang"]:checked',
+        );
+        const bidangCell = document.getElementById("bidang-cell");
+        if (!bidangChecked.length) {
+          bidangCell.style.outline = "2px solid #e53e3e";
+          bidangCell.style.borderRadius = "6px";
+          ok = false;
+        } else {
+          bidangCell.style.outline = "";
+        }
+
+        return ok;
+      }
+
+      document
+        .getElementById("formKerjasama")
+        .addEventListener("submit", (e) => {
+          e.preventDefault();
+          if (!validateAll()) {
+            const first = document.querySelector(".invalid");
+            if (first)
+              first.scrollIntoView({ behavior: "smooth", block: "center" });
+            return;
+          }
+          document.getElementById("modalConfirm").classList.add("active");
+        });
+
+      document.getElementById("btnBatal").addEventListener("click", () => {
+        document.getElementById("modalConfirm").classList.remove("active");
+      });
+      document.getElementById("closeConfirm").addEventListener("click", () => {
+        document.getElementById("modalConfirm").classList.remove("active");
+      });
+
+      document.getElementById("btnKirim").addEventListener("click", () => {
+        document.getElementById("modalConfirm").classList.remove("active");
+        document.getElementById("modalSuccess").classList.add("active");
+      });
+
+      document.getElementById("btnMengerti").addEventListener("click", () => {
+        document.getElementById("modalSuccess").classList.remove("active");
+        document.getElementById("formKerjasama").reset();
+        btnSubmit.disabled = true;
+        toggleTerms.checked = false;
+        requiredFields.forEach((el) => markInvalid(el, false));
+        document.getElementById("jk-cell").style.outline = "";
+        document.getElementById("bidang-cell").style.outline = "";
+        termsRow.style.borderColor = "";
+      });
+
+      document.getElementById("btnReset").addEventListener("click", () => {
+        document.getElementById("formKerjasama").reset();
+        btnSubmit.disabled = true;
+        toggleTerms.checked = false;
+        requiredFields.forEach((el) => markInvalid(el, false));
+        document.getElementById("jk-cell").style.outline = "";
+        document.getElementById("bidang-cell").style.outline = "";
+        termsRow.style.borderColor = "";
+      });
+
+      document
+        .getElementById("modalConfirm")
+        .addEventListener("click", function (e) {
+          if (e.target === this) this.classList.remove("active");
+        });
+      document
+        .getElementById("modalSuccess")
+        .addEventListener("click", function (e) {
+          if (e.target === this) this.classList.remove("active");
+        });
+    </script>
+  </body>
+</html>
